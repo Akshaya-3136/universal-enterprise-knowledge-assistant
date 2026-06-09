@@ -1,0 +1,8 @@
+{
+  "name": "Universal Enterprise Knowledge Assistant",
+  "description": "A production-grade multi-domain RAG platform supporting multilingual speech & text, automated OCR, domain classification, document comparison, and compliance reporting with explainable AI outputs.",
+  "requestFramePermissions": [
+    "microphone"
+  ],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
